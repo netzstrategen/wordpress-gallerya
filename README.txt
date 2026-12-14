@@ -3,7 +3,7 @@ Contributors: netzstrategen, fabianmarz, juanlopez4691, lucapipolo, tha_sun, gyo
 Tags: gallery, image gallery, video gallery, carousel, lightbox, slider, responsive gallery, image slider, lightgallery, flickity
 Requires at least: 5.0
 Tested up to: 6.9.1
-Stable tag: 3.3.0
+Stable tag: 3.3.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,6 +23,9 @@ Gallerya transforms the WordPress native post gallery into a full fledged slides
 * PHP 7.0 or later.
 
 == Changelog ==
+
+= 3.3.1 =
+Fixed a critical error on variable product pages when another plugin renders the product gallery before WooCommerce sets up the product.
 
 = 3.3.0 =
 Added file name and alt text on hover, drag and drop sorting and multi-row layout to the variation gallery in the backend.

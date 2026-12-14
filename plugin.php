@@ -2,7 +2,7 @@
 
 /*
   Plugin Name: Gallerya
-  Version: 3.3.0
+  Version: 3.3.1
   Text Domain: gallerya
   Description: Change the native post gallery to be displayed as a slider with lightbox support.
   Author: netzstrategen

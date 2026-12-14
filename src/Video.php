@@ -40,7 +40,10 @@ class Video {
   public static function replaceFeaturedImageWithVideo($html, $thumbnail_id) {
     global $product;
 
-    if (!$product) {
+    // $product is still the product slug (a WordPress query var) when another
+    // plugin renders the gallery before the loop, e.g. Woo Product Gallery
+    // Slider building its variation markup on wp_enqueue_scripts.
+    if (!$product instanceof \WC_Product) {
       return $html;
     }
 
